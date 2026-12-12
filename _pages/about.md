@@ -13,7 +13,7 @@ I am a first-year PhD candidate at HKUST NLP Group.
 
 - **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology.
 - **B.Eng.** (2020-2024), Shanghai Jiao Tong University; graduated in June 2024.
-- My PhD supervisor is Professor Junxian He, who also previously advised me during my undergraduate studies at SJTU.
+- The HKUST NLP Group focuses on natural language processing research and is led by Professor Junxian He, my PhD supervisor. He also previously advised me during my undergraduate studies at SJTU.
 
 ## Research Focus
 
